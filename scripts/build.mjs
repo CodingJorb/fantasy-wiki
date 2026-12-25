@@ -309,7 +309,7 @@ async function mainPage() {
     if (!champs.length) return 'No champion has yet been crowned.';
     if (champs.length === 1) return `Its only champion to date is <b>${esc(champs[0].champion)}</b>.`;
     const [topName, topN] = mostTitles[0];
-    if (topN === champs.length) return `${numWord(champs.length)[0].toUpperCase() + numWord(champs.length).slice(1)} of its completed seasons have been won by <b>${esc(topName)}</b>.`;
+    if (topN === champs.length) return `${champs.length === 2 ? 'Both' : `All ${numWord(champs.length)}`} of its completed seasons have been won by <b>${esc(topName)}</b>.`;
     return `Its champions have been ${champs.map(c => `${esc(c.champion)} (${c.season})`).join(', ')}.`;
   })();
   const history = await Promise.all(seasons.map(async s => {
