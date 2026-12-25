@@ -32,6 +32,9 @@ jobs:
       - name: Build the site
         run: node scripts/build.mjs
 
+      - name: Check the site
+        run: node scripts/check.mjs
+
       - name: Save this week's data snapshot
         if: github.event_name != 'pull_request'
         run: |

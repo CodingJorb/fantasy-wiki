@@ -5,7 +5,8 @@
   "description": "A deadpan mock encyclopedia for our Sleeper fantasy football league, rebuilt weekly from Sleeper's public API.",
   "scripts": {
     "fetch": "node scripts/fetch.mjs",
-    "build": "node scripts/build.mjs"
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs"
   },
   "engines": { "node": ">=20" }
 }
